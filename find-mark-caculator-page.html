@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>find final mark</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400..700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="find-mark-caculator.css">
+    </head>
+    <body>
+        <header class="header">
+            <div class="header-container">
+                <div class="left-side">
+                <img src="/img/return icon.png" href=""/>
+               <i class="fa-solid fa-bell" style="color: #0d0d0d;"></i>
+            </div>
+            <div class="logo">
+                <span> زمايل</span>
+                <img src="/img/zamayl-logo.png" href=""/>
+              
+            </div>
+            <div class="profile">
+                <img src="/img/profile.jpg"/>
+
+            </div>
+            </div>
+        </header>
+     <div class="content">
+       <p class="content-title">
+        حساب علامة الامتحان النهائي
+       </p> 
+    <form id="gradeForm">
+        <div class="input-container mid-mark"> 
+            <i id="status-icon-mid-mark" class="fa-solid fa-circle-info"></i>
+              <input id="midMark" name="midMark" type="number"  />
+               <label class="midMark">علامة الامتحان النصفي</label>
+        </div>
+        <div class="input-validiation" id="midMark-error">الرجاء ادخال قيمة صحيحة من 0 الى 100</div>
+
+         <div class="input-container activity-mark"> 
+            <i id="status-icon-activity-mark" class="fa-solid fa-circle-info"></i>
+              <input id="activityMark"  type="number" />
+                <label class="activityMark">علامة النشاط </label>
+        </div>
+        <div class="input-validiation" id="activityMark-error">الرجاء ادخال قيمة صحيحة من 0 الى 100.</div>
+
+        <div class="info">إذا كانت المادة <span>بلا نشاط</span>  يرجى ترك الخانة فارغة</div>
+        
+<div class="subject-without-tasks">
+  <p>
+    جميع المواد التالية لا تحتوي على نشاطات 
+  </p>
+  <ul>
+    <li>(1)اللغة العربية</li>
+    <li>اللغة الانجليزية(1)</li>
+    <li> تاريخ القدس</li>
+    <li> فلسطين والقضية الفلسطسنية</li>
+    <li> المهارات الحياتية</li>
+    <li>المسؤولية المجتمعية</li>
+ <li>المسؤولية المجتمعية</li>
+ <li>الثقافة الاسلامية</li>
+ <li> الحركة الاسيرة</li>
+ <li>الحضارات البشرية ومنجزاتها</li>
+ <li>الحضارة العربية الاسلامية</li>
+ <li>مادة مكافحة الفساد:التحديات والحلول</li>
+
+
+
+
+
+
+ 
+  </ul>
+</div>
+     
+
+         <div class="input-container material-mark">
+             <i id="status-icon-material-mark" class="fa-solid fa-circle-info"></i>
+              <input id="materialMark" type="number"  />
+                <label class="materialMark">علامة المادة </label>
+       </div>
+          <div class="input-validiation" id='materialMark-error'>الرجاء ادخال قيمة صحيحة من 0 الى 100</div>
+           <div class="input-validation-error" >يرجى التحقق من المدخلات </div>
+             <div class="final-mark-container" >
+              
+             </div>
+               <button type="submit">حساب العلامة </button>
+       </form>
+   
+    
+      
+     </div>
+  <footer>
+       <div>
+         <i  class="fa-solid fa-user" ></i>
+         <p>حسابي</p>
+       </div>
+       <div>
+          <i  class="fa-solid fa-book-open"></i>
+            <p>المواد</p>
+       </div>
+          <div>
+         <i  class="fa-solid fa-calendar-days" ></i>
+            <p>أذوناتي</p>
+       </div>
+          <div>
+              <i class="fa-solid fa-house active" ></i>
+            <p>الرئيسية</p>
+       </div>
+    
+  </footer>
+  <script src="/find-mark-caculator.js"></script>
+    </body>
+</html>

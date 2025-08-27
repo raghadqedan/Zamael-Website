@@ -1,0 +1,293 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+:root{
+    --main-color:#198754;
+}
+body{
+
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  margin: 0;  
+
+  overflow-y: scroll;
+}
+
+/* Start Header */
+.header{
+ width: 100%;
+height: 80px;
+ background: #fff;
+ z-index: 10;
+  box-shadow: 0.8px 0.8px 20px rgba(128, 128, 128, 0.144);
+  position: fixed;
+  top: 0;
+  right: 0;
+  border-radius: 0px 10px  10px 0;
+  background-color: #fff;
+
+
+}
+.header .header-container{
+   padding: 20px 20px;
+    display: flex;
+    flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+
+    
+}
+.header .left-side >img{
+    width: 20px;
+    height: 20px;
+    margin-right: 30px;
+
+}
+.left-side i{
+   font-size: 25px;
+   
+    
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+.logo img{
+    width: 30px;
+    height: 30px;
+    
+}
+.logo span{
+    color: #007b06;
+    font-weight: bold;
+    font-size: 30px;
+    font-family:"Reem Kufi",sans-serif;
+}
+.profile img{
+    width: 25px;
+    height: 25px;
+
+}
+
+header img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+
+
+/* End Header */
+/* Start content  */
+
+body .content {
+    padding-top: 80px;
+    padding-bottom: 70px;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.content-title{
+    text-align: center;
+    font-size: 24px;
+    color: black;
+    margin-bottom: 30px;
+}
+#gradeForm{
+     width: 70vw;
+  max-width: 600px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#gradeForm .input-container{
+    position: relative;
+ width: 100%;
+ background-color: white;
+ box-shadow: 4px 4px 20px #fff;
+ border-radius: 4px;
+ height: 40px;
+ border: 1px solid gray;
+ display: flex;
+align-items: center;
+padding: 5px 10px;
+margin-bottom: 10px;
+margin-top: 10px;
+
+}
+#gradeForm .input-container.error{
+ border-color: rgb(255, 0, 0);
+}
+
+#gradeForm .input-container label{
+    position: absolute;
+    top:30%;
+    right: 10px;
+    color: black;
+    font-size: 16px;
+}
+#gradeForm .input-container input{
+    width:80%;
+    margin-left: 10px;
+    border: none;
+    text-align: start;
+  font-weight: bold;
+  text-align: start;
+  outline: none;
+  
+  
+
+}
+
+#gradeForm .input-container input:focus ~ label{
+  top: 5px;
+  font-size: 12px;
+  color: gray;
+}
+
+#gradeForm .input-validiation{
+    color: rgb(255, 0, 0);
+    font-size: 12px;
+    text-align:end;
+   display: none;
+}
+
+.input-validation-error{
+    color: rgb(255, 0, 0);
+    font-size: 16px;
+    text-align:center;
+    display: none;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+#gradeForm .info{
+    margin-top: 10px;
+     color:rgba(0, 0, 0, 0.626);
+    font-size: 12px;
+    text-align:end;
+}
+#gradeForm .info span{
+    color: var(--main-color);
+    font-weight: 500;
+    cursor: pointer;
+    font-weight: bold;
+}
+button{
+    width: 50%;
+    max-width: 300px;
+    background-color:var(--main-color) ;
+    color: white;
+    font-size: 18px;
+    padding: 7px 15px;
+    margin-top: 25px;
+    border: none;
+    box-shadow: 2px 2px 40px  rgba(0, 0, 0, 0.163);
+    border-radius: 4px;
+}
+button:hover{
+    background-color: #13663f;
+}
+
+.subject-without-tasks{
+   display: none;
+   margin-top: 10px;
+
+}
+.subject-without-tasks.active {
+   display: block;
+}
+.subject-without-tasks p{
+    text-align: end;
+    font-size: 16px;
+       color: black;
+}
+.subject-without-tasks ul{
+ direction: rtl;    
+   list-style-position: inside;
+      color: black;
+}
+.subject-without-tasks ul li{
+   
+     font-size: 14px;
+     text-align: start;
+       
+     
+}
+
+.final-mark-container{
+    background-color: rgba(128, 128, 128, 0.312);
+    padding: 12px 10px;
+    margin-top: 20px;
+    color: var(--main-color);
+    font-weight: 600;
+    width: 200px;
+    display: none;
+    border-radius: 6px;
+
+}
+
+/*  inputلاخفاء الاسهم الخاصة ب   */
+/* Firefox */
+input[type=number] {
+    -moz-appearance: textfield;
+}
+
+/* Chrome, Safari, Edge */
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+
+
+/* End content */
+
+
+
+
+
+/* start footer  */
+footer{
+    height: 70px;
+    z-index: 20px;
+    box-shadow: 10 10 40 #fff ;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: fixed;
+    padding: 10px 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    flex-wrap: wrap;
+    background-color: #fff;
+
+  
+  
+  
+}
+footer i{
+    font-size: 20px;
+    color:rgba(0, 0, 0, 0.732);
+    
+    
+}
+.active{
+color: var(--main-color);
+}
+
+footer p{
+    font-size: 12px;
+}
+
+
+/* End footer */
